@@ -16,7 +16,7 @@ document
       const dados = await resposta.json();
 
       if (usuarioDigitado === dados.usuario && senhaDigitada === dados.senha) {
-        window.location.href = "home.html";
+        window.location.href = "frontend/home.html";
       } else {
         document.getElementById("mensagem").textContent =
           "Usuário ou senha incorretos.";

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Teste de Afinidade Terapêutica | Psicando</title>
+
+    <link rel="stylesheet" href="estilo_teste.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <a href="home.html" class="logo">psicando.</a>
+    </header>
+
+    <main class="container">
+
+        <!-- TELA INICIAL -->
+
+        <section id="tela-inicial" class="card">
+
+            <span class="categoria">
+                AUTOCONHECIMENTO
+            </span>
+
+            <h1>Qual abordagem terapêutica combina com você?</h1>
+
+            <p>
+                Existem diferentes caminhos para se conhecer.
+                Descubra com quais abordagens terapêuticas
+                você mais se identifica.
+            </p>
+
+            <p>
+                Responda a 21 afirmações, indicando o quanto
+                você se identifica com cada uma delas.
+            </p>
+
+            <p>
+                Não existem respostas certas ou erradas.
+                Responda de acordo com suas preferências.
+            </p>
+
+            <button id="btn-iniciar" class="btn-principal">
+                Começar teste
+            </button>
+
+            <small>
+                Tempo estimado: 5 minutos.
+                Não é necessário realizar cadastro.
+            </small>
+
+        </section>
+
+
+        <!-- TELA DAS PERGUNTAS -->
+
+        <section id="tela-perguntas" class="card" hidden>
+
+            <div class="progresso-info">
+
+                <span>Seu progresso</span>
+
+                <span id="contador">01 / 21</span>
+
+            </div>
+
+            <div class="barra-progresso">
+                <div id="progresso"></div>
+            </div>
+
+            <span class="categoria">
+                QUESTIONÁRIO DE AFINIDADE TERAPÊUTICA
+            </span>
+
+            <h2 id="texto-pergunta"></h2>
+
+            <p class="instrucao">
+                O quanto você se identifica com essa afirmação?
+            </p>
+
+            <div id="escala" class="escala">
+
+                <button class="nota" data-valor="0">0</button>
+                <button class="nota" data-valor="1">1</button>
+                <button class="nota" data-valor="2">2</button>
+                <button class="nota" data-valor="3">3</button>
+                <button class="nota" data-valor="4">4</button>
+                <button class="nota" data-valor="5">5</button>
+
+            </div>
+
+            <div class="legenda-escala">
+
+                <span>Não me identifico</span>
+
+                <span>Me identifico totalmente</span>
+
+            </div>
+
+            <p id="descricao-nota" aria-live="polite"></p>
+
+            <div class="navegacao">
+
+                <button id="btn-voltar" class="btn-secundario">
+                    Voltar
+                </button>
+
+                <button id="btn-proximo" class="btn-principal" disabled>
+                    Continuar →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TELA DOS RESULTADOS -->
+
+        <section id="tela-resultado" class="card" hidden>
+
+            <span class="categoria">
+                SEU PERFIL TERAPÊUTICO
+            </span>
+
+            <h1>Descubra seus caminhos</h1>
+
+            <p id="resumo-resultado"></p>
+
+            <div class="grafico-container">
+
+                <div id="grafico-resultado">
+
+                    <div class="centro-grafico">
+
+                        <strong id="porcentagem-principal"></strong>
+
+                        <span id="abordagem-principal"></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div id="legenda-resultado"></div>
+
+            <div id="explicacoes-resultado"></div>
+
+            <p class="aviso">
+
+                Este questionário é informativo e não constitui
+                um teste psicológico validado, diagnóstico ou
+                indicação clínica de tratamento.
+
+            </p>
+
+            <button id="btn-refazer" class="btn-principal">
+                Refazer teste
+            </button>
+
+            <a href="index.html" class="link-inicio">
+                Voltar para o início
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Psicando — Diferentes caminhos para se conhecer.
+    </footer>
+
+
+    <!-- ARQUIVOS JAVASCRIPT -->
+
+    <script src="perguntas.js"></script>
+    <script src="resultados.js"></script>
+    <script src="teste.js"></script>
+
+</body>
+
+</html>
